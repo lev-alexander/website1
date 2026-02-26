@@ -177,10 +177,15 @@ body {
   width: max-content;
   will-change: transform;
   animation: scroll var(--scroll-duration, 16s) linear infinite;
+  animation-play-state: paused;
 }
 
 .marquee-fast {
   animation: scroll var(--scroll-duration, 12s) linear infinite;
+}
+
+.marquee.is-ready {
+  animation-play-state: running;
 }
 
 .marquee-content {
@@ -230,7 +235,7 @@ body {
 .work-cta {
   display: flex;
   justify-content: center;
-  margin: -60px auto 120px;
+  margin: -60px auto 60px;
   padding: 0 40px;
 }
 
@@ -398,7 +403,7 @@ body {
 
 .work-image {
   width: 100%;
-  height: 220px;
+  height: 264px;
   object-fit: cover;
   border: 2px solid #000000;
 }
@@ -434,7 +439,7 @@ body.work-modal-open {
   }
 
   .work-cta {
-    margin: -40px auto 90px;
+    margin: -40px auto 45px;
   }
 }
 
@@ -484,14 +489,15 @@ body.work-modal-open {
   border-top: 2px solid #000;
   border-bottom: 2px solid #000;
   padding: 30px 0;
-  margin: 0 0 80px 0;
+  margin: 0 0 12px 0;
 }
 
 /* ==================== FOOTER ==================== */
 .footer {
-  padding: 60px 40px 40px;
+  padding: 0 40px 40px;
   position: relative;
   border-top: 1px solid #000;
+  overflow: visible;
 }
 
 .footer-grid {
@@ -500,7 +506,7 @@ body.work-modal-open {
   gap: 40px;
   max-width: 1400px;
   margin: 0 auto;
-  align-items: start;
+  align-items: end;
 }
 
 .footer-left {
@@ -514,6 +520,73 @@ body.work-modal-open {
   flex-direction: column;
   align-items: flex-end;
   gap: 20px;
+}
+
+.footer-cutout {
+  position: absolute;
+  display: flex;
+  align-items: flex-end;
+  z-index: 3;
+  bottom: 0;
+  right: calc(40px + 230px);
+}
+
+.footer-cutout img {
+  width: min(300px, 48vw);
+  height: auto;
+  display: block;
+}
+
+.speech-bubble {
+  position: absolute;
+  top: -14px;
+  left: 55%;
+  transform: translate(-50%, -100%);
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  z-index: 2;
+}
+
+.speech-bubble.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.speech-bubble-inner {
+  display: inline-block;
+  background: #000000;
+  color: #FFFFFF;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border: 2px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  position: relative;
+  white-space: nowrap;
+  animation: bubble-vibrate 1s ease-in-out infinite;
+}
+
+.speech-bubble-inner::after {
+  content: '';
+  position: absolute;
+  left: 18px;
+  bottom: -10px;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #000000;
+}
+
+@keyframes bubble-vibrate {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(1px, -1px) rotate(-0.4deg); }
+  50% { transform: translate(-1px, 1px) rotate(0.4deg); }
+  75% { transform: translate(1px, 0) rotate(-0.2deg); }
 }
 
 .legal-text {
@@ -622,6 +695,15 @@ body.work-modal-open {
 
   .footer-right {
     align-items: flex-start;
+  }
+
+  .footer-cutout {
+    position: static;
+    margin: 0 0 20px 0;
+  }
+
+  .speech-bubble {
+    left: 50%;
   }
 
   .corner-text {
@@ -786,6 +868,49 @@ body.work-modal-open {
     </div>
     <div class="work-content">
       <div class="work-feed">
+        <details class="work-item">
+          <summary>
+            <img class="work-image" src="assets/work/project-12.jpeg" alt="Heineken">
+            <div class="work-item-header">
+              <div class="work-title-text">Heineken</div>
+              <span class="work-expand">Expand</span>
+            </div>
+          </summary>
+          <div class="work-body">
+            <p>Working as the lead strategist on Heineken Studio while freelancing for Bompas &amp; Parr, I had the pleasure of imagining the future of beer. The was in two parts, firstly to craft a stronger strategic story between Heineken Studios and the masterbrand. Secondly create the visual brand world of two confidential new product developments.</p>
+            <p>I came up with the entire playbook for these two innovation projects, from insight, to strategy, to audience, to consumption moments, to recipe development, and finally brand world, POS, and activation tools. These innovations were trialled at a number of events and you may bump into then in Amsterdam one day.</p>
+            <p>I love innovation projects, and dreaming up new ways to see brands and categories. Hit me up for more of this please!</p>
+          </div>
+        </details>
+
+        <details class="work-item">
+          <summary>
+            <img class="work-image" src="assets/work/project-13.png" alt="Blu">
+            <div class="work-item-header">
+              <div class="work-title-text">Blu</div>
+              <span class="work-expand">Expand</span>
+            </div>
+          </summary>
+          <div class="work-body">
+            <p>I was the lead global strategist on blu for close to 2.5 years while freelancing for 9Rooftops. Working as the lead strategic agency, we would be the glue to tie up all the agency partners together for the global no.2 vape brand as part of Imperial Brands group. My job as lead strategist would be to look after all the consumer insights, audience segmentation, creative campaign oversight, digital asset oversight, market executions, wholesaler and trade strategies, internal workshops and upskilling - and probably a lot more I’m forgetting!</p>
+            <p>Working in strategy at a global level, and intimately with markets - is my sweet spot. Some may hate the politics, longer planning timelines, internal pitching etc. but from my experience at Pernod Ricard, this feels like home to me. If you need a hand with complex global projects, with lots of people and moving parts - hit me up!</p>
+          </div>
+        </details>
+
+        <details class="work-item">
+          <summary>
+            <img class="work-image" src="assets/work/project-14.jpeg" alt="ZYN">
+            <div class="work-item-header">
+              <div class="work-title-text">ZYN</div>
+              <span class="work-expand">Expand</span>
+            </div>
+          </summary>
+          <div class="work-body">
+            <p>As Strategy Director at Human Services, I was overseeing and planning the launch of new ZYN pouches in Switzerland in the form of a 360 launch activation toolkit. My ownership was for the local audience insight, crafting the perfect psychographic entry points for the brand, writing the comms strategy by adapting the global toolkits to a local market, and briefing the creative team on the activational assets needed to make the launch a success.</p>
+            <p>We had to present our work simultaneously to global and local market teams and we passed first time.</p>
+          </div>
+        </details>
+
         <details class="work-item">
           <summary>
             <img class="work-image" src="assets/work/project-01.jpeg" alt="Chivas Regal Pioneers (Japan)">
@@ -1026,6 +1151,13 @@ body.work-modal-open {
 
 <!-- ==================== FOOTER ==================== -->
 <footer class="footer">
+  <div class="footer-cutout">
+    <img src="assets/lev-cutout.png" alt="Lev Alexander cutout">
+    <a class="speech-bubble" href="mailto:lev@lev-alexander.com" aria-label="Email Lev Alexander">
+      <span class="speech-bubble-inner">📞 MAKE MAGIC 📞</span>
+    </a>
+  </div>
+
   <div class="footer-grid">
     <div class="footer-left">
       <div class="legal-text">
@@ -1182,10 +1314,18 @@ body.work-modal-open {
 
       marquee.style.setProperty('--scroll-distance', `${distance}px`);
       marquee.style.setProperty('--scroll-duration', `${duration}s`);
+      marquee.classList.add('is-ready');
     });
   }
 
-  window.addEventListener('load', setMarqueeVars);
+  const scheduleSet = () => requestAnimationFrame(setMarqueeVars);
+
+  window.addEventListener('load', scheduleSet);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(scheduleSet).catch(() => {});
+  }
+  setTimeout(scheduleSet, 150);
+
   window.addEventListener('resize', () => {
     clearTimeout(window.__marqueeResizeTimer);
     window.__marqueeResizeTimer = setTimeout(setMarqueeVars, 150);
@@ -1224,6 +1364,26 @@ body.work-modal-open {
       closeWork();
     }
   });
+})();
+
+// Speech bubble visibility on footer reveal
+(function() {
+  const footer = document.querySelector('.footer');
+  const bubble = document.querySelector('.speech-bubble');
+
+  if (!footer || !bubble || !('IntersectionObserver' in window)) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        bubble.classList.add('is-visible');
+      } else {
+        bubble.classList.remove('is-visible');
+      }
+    });
+  }, { threshold: 0.35 });
+
+  observer.observe(footer);
 })();
 </script>
 

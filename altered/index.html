@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altered Support, Privacy Policy and Terms of Use</title>
+<meta name="description" content="Public support, contact, privacy policy, terms of use, account deletion and data export information for the Altered iOS app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Neuton:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: #050505;
+    color: #f6f0e7;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(circle at 18% 0%, rgba(196, 163, 96, 0.12), transparent 30rem),
+      linear-gradient(180deg, #050505 0%, #10100d 48%, #050505 100%);
+    color: #f6f0e7;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.62;
+  }
+
+  a {
+    color: #f2d38b;
+    text-decoration-color: rgba(242, 211, 139, 0.45);
+    text-underline-offset: 0.18em;
+  }
+
+  a:hover,
+  a:focus {
+    color: #fff5d6;
+    text-decoration-color: currentColor;
+  }
+
+  .page {
+    width: min(100%, 1120px);
+    margin: 0 auto;
+    padding: 28px 20px 72px;
+  }
+
+  header {
+    min-height: 72vh;
+    display: grid;
+    align-content: center;
+    gap: 28px;
+    padding: 48px 0 56px;
+    border-bottom: 1px solid rgba(242, 211, 139, 0.22);
+  }
+
+  .brand {
+    font-family: "Neuton", Georgia, serif;
+    font-size: clamp(4.8rem, 15vw, 12rem);
+    font-weight: 800;
+    line-height: 0.78;
+    letter-spacing: 0;
+    margin: 0;
+  }
+
+  .lede {
+    max-width: 760px;
+    margin: 0;
+    color: #d8d1c4;
+    font-size: clamp(1.05rem, 2.8vw, 1.45rem);
+  }
+
+  .updated {
+    color: #a9a190;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  nav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(242, 211, 139, 0.32);
+    border-radius: 999px;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.035);
+    color: #f8ead0;
+    font-size: 0.92rem;
+    text-decoration: none;
+  }
+
+  main {
+    display: grid;
+    gap: 52px;
+  }
+
+  section {
+    scroll-margin-top: 24px;
+  }
+
+  .panel {
+    border: 1px solid rgba(242, 211, 139, 0.18);
+    background: rgba(8, 8, 7, 0.72);
+    padding: clamp(22px, 4vw, 40px);
+  }
+
+  h2,
+  h3,
+  h4 {
+    font-family: "Neuton", Georgia, serif;
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: 0;
+    color: #fff8e8;
+  }
+
+  h2 {
+    margin: 0 0 22px;
+    font-size: clamp(2.35rem, 7vw, 5.6rem);
+  }
+
+  h3 {
+    margin: 34px 0 12px;
+    font-size: clamp(1.75rem, 4vw, 2.8rem);
+  }
+
+  h4 {
+    margin: 24px 0 8px;
+    font-size: 1.35rem;
+  }
+
+  p,
+  li {
+    color: #d8d1c4;
+    font-size: 1rem;
+  }
+
+  p {
+    margin: 0 0 14px;
+  }
+
+  ul,
+  ol {
+    margin: 0 0 18px;
+    padding-left: 1.35rem;
+  }
+
+  .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .fact {
+    border-top: 1px solid rgba(242, 211, 139, 0.2);
+    padding-top: 14px;
+  }
+
+  .fact strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #fff8e8;
+    font-family: "Neuton", Georgia, serif;
+    font-size: 1.35rem;
+    line-height: 1.05;
+  }
+
+  .callout {
+    margin-top: 22px;
+    border-left: 3px solid #f2d38b;
+    padding: 14px 0 2px 18px;
+  }
+
+  .document {
+    border-top: 1px solid rgba(242, 211, 139, 0.24);
+    padding-top: 24px;
+  }
+
+  .document:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .document-title {
+    margin-bottom: 4px;
+  }
+
+  .legal-date {
+    color: #a9a190;
+    font-size: 0.92rem;
+    margin-bottom: 24px;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(242, 211, 139, 0.22);
+    color: #a9a190;
+    font-size: 0.92rem;
+  }
+
+  @media (max-width: 760px) {
+    .page {
+      padding: 18px 16px 56px;
+    }
+
+    header {
+      min-height: auto;
+      padding: 38px 0 42px;
+    }
+
+    .quick-grid {
+      grid-template-columns: 1fr;
+    }
+
+    nav a {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1 class="brand">Altered</h1>
+      <p class="lede">Support, contact details, account deletion, data export, Privacy Policy and Terms of Use for the Altered iOS app.</p>
+    </div>
+    <p class="updated">Last updated: 12 May 2026</p>
+    <nav aria-label="Page sections">
+      <a href="#support">Support</a>
+      <a href="#account-deletion">Account deletion</a>
+      <a href="#data-export">Data export</a>
+      <a href="#privacy-policy">Privacy Policy</a>
+      <a href="#terms-of-use">Terms of Use</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="support" class="panel">
+      <h2>Altered app support</h2>
+      <div class="quick-grid">
+        <div class="fact">
+          <strong>Support email</strong>
+          <p><a href="mailto:lev@lev-alexander.com">lev@lev-alexander.com</a></p>
+        </div>
+        <div class="fact">
+          <strong>Contact email</strong>
+          <p><a href="mailto:lev@lev-alexander.com">lev@lev-alexander.com</a></p>
+        </div>
+        <div class="fact">
+          <strong>Company and legal owner</strong>
+          <p>LEV ALEXANDER LIMITED, a company registered in England and Wales under company number 14816976.</p>
+        </div>
+        <div class="fact">
+          <strong>Registered office</strong>
+          <p>80 West Street, North Creake, Fakenham, England, NR21 9LQ.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <p>Altered is for adults aged 18 or over. It is a wellness, behaviour-change and self-improvement app for adults who want to stop drinking. It is not medical treatment, addiction treatment, detox support, therapy, counselling, crisis support or an emergency service.</p>
+      </div>
+    </section>
+
+    <section id="account-deletion" class="panel">
+      <h2>Account deletion</h2>
+      <p>You can initiate account deletion inside the Altered app from <strong>Settings &gt; Account &gt; Delete Account</strong>.</p>
+      <p>You can also request help with deletion by emailing <a href="mailto:lev@lev-alexander.com?subject=Altered%20account%20deletion%20request">lev@lev-alexander.com</a>.</p>
+      <p>Deleting your Altered account removes your account and associated personal data from active systems, including synced Supabase progress data, except for data that must be kept for legal, tax, accounting, fraud prevention, security or safety reasons. Deleting your account does not automatically cancel an active App Store subscription. Subscriptions must be managed through your Apple Account subscription settings.</p>
+    </section>
+
+    <section id="data-export" class="panel">
+      <h2>Data export request</h2>
+      <p>You can request a copy of personal data Altered holds about you by emailing <a href="mailto:lev@lev-alexander.com?subject=Altered%20data%20export%20request">lev@lev-alexander.com</a>.</p>
+      <p>We may need to verify your identity before responding. We aim to respond within one month unless the request is complex or the law allows more time.</p>
+    </section>
+
+    <section id="privacy-policy" class="panel document">
+      <h2 class="document-title">Altered Privacy Policy</h2>
+      <p class="legal-date">Last updated: 12 May 2026</p>
+      <p>This Privacy Policy explains how LEV ALEXANDER LIMITED, trading as Altered, collects, uses, stores and shares personal data when you use the Altered iOS app, websites or pages connected to the app, support channels and related services.</p>
+      <p>Altered is a wellness, behaviour-change and self-improvement app for adults who want to stop drinking. It is not medical treatment, addiction treatment, detox support, therapy, counselling, crisis support or an emergency service.</p>
+
+      <h3>1. Who we are</h3>
+      <p>The data controller is LEV ALEXANDER LIMITED, a company registered in England and Wales under company number 14816976.</p>
+      <p>Registered office: 80 West Street, North Creake, Fakenham, England, NR21 9LQ.</p>
+      <p>Contact email for privacy, support, data access and deletion requests: <a href="mailto:lev@lev-alexander.com">lev@lev-alexander.com</a>.</p>
+      <p>We have not appointed a Data Protection Officer at this stage. If that changes, we will update this Privacy Policy.</p>
+
+      <h3>2. Minimum age</h3>
+      <p>Altered is for users aged 18 or over. You must not use Altered if you are under 18. If we learn that we have collected personal data from someone under 18, we will delete it where required by law.</p>
+
+      <h3>3. Data we collect</h3>
+      <h4>3.1 Account and login data</h4>
+      <ul>
+        <li>First name.</li>
+        <li>Email address.</li>
+        <li>Authentication identity and account ID.</li>
+        <li>Apple Sign In identifier if you use Apple Sign In.</li>
+        <li>Email and password login credentials if you choose email and password login. Passwords should be stored in protected form by the authentication provider and not as readable plain text.</li>
+        <li>Basic account status, settings and security information.</li>
+      </ul>
+
+      <h4>3.2 Subscription and purchase data</h4>
+      <ul>
+        <li>Subscription product, entitlement status and access status.</li>
+        <li>App Store receipt and transaction identifiers where needed to confirm your purchase.</li>
+        <li>Trial status, renewal status, cancellation status and purchase history where made available by Apple or RevenueCat.</li>
+      </ul>
+      <p>We do not receive or store your full payment card details. App Store payments are handled by Apple.</p>
+
+      <h4>3.3 Sobriety, progress and app-use data</h4>
+      <ul>
+        <li>Sober day logs and drinking day logs that you choose to enter.</li>
+        <li>Total sober days, current sober streak, Chapter history, calendar status and missing-log status.</li>
+        <li>Opened cards, saved cards, discarded cards, pack progress, card library progress and member status.</li>
+        <li>Notification preferences and local reminder settings.</li>
+        <li>Panic tool usage where needed to operate or improve the app, such as use of guided breathing, guided walk or coin shine.</li>
+      </ul>
+      <p>This data may be synced to Supabase so that your account and progress can work across supported devices and recover after reinstalling the app. Supabase will be configured to use an EU region where available for the Altered project.</p>
+
+      <h4>3.4 Ritual entries</h4>
+      <p>Growth Ritual and Release Ritual entries are designed to be private and temporary. They are not saved to your account, not synced to Supabase and not stored on our servers. The app may briefly process the text on your device to show the ritual animation, then the entry is discarded.</p>
+      <p>You should still avoid screenshots, screen recordings, third-party keyboards or device-level backups if you want ritual content to remain completely private, because those tools are outside our control.</p>
+
+      <h4>3.5 Future-self identity text</h4>
+      <p>Future-self identity text, if entered in the app, is intended to be temporary. It is not synced to Supabase and is deleted immediately after the relevant app experience has used it. We do not use future-self identity text in community features.</p>
+      <p>If we later decide to store or sync future-self identity text, we will update this Privacy Policy and obtain any consent or permissions required before doing so.</p>
+
+      <h4>3.6 Community cards</h4>
+      <p>If you choose to submit a Sunday community card, we collect the text you submit, the member status shown with it and moderation information linked to the submission.</p>
+      <p>Community cards are intended to be anonymous to other users, but they are reviewed by a human moderator before they may be added to the community card archive. Cards are not placed into the live card pool until they pass moderation.</p>
+      <p>Do not include your name, contact details, another person’s identity, medical details, illegal content, or anything you would not want a moderator to read.</p>
+
+      <h4>3.7 Support and feedback data</h4>
+      <p>Emails, messages, attachments and other information you send to us for support, founder feedback, data export, data deletion, complaints or general enquiries.</p>
+      <p>The contact details needed to reply to you.</p>
+
+      <h4>3.8 Device, security and diagnostics data</h4>
+      <ul>
+        <li>Device type, operating system, app version and language settings.</li>
+        <li>IP address, server logs and security events created by our hosting and infrastructure providers.</li>
+        <li>Push notification token if you opt in to notifications.</li>
+        <li>Crash logs, performance information and error reports if crash reporting is later enabled in the final build.</li>
+      </ul>
+
+      <h4>3.9 Analytics</h4>
+      <p>At the time of writing, Altered does not use a third-party analytics or crash reporting tool. We may add privacy-conscious product analytics later, for example Mixpanel or a similar provider, to understand how the app is used and to improve the product.</p>
+      <p>If analytics are enabled, we intend to use anonymous, aggregated or pseudonymous event data where possible. Analytics must not intentionally include ritual entries, future-self identity text, community card text, support message content, or other free-text sensitive content. We will not use analytics for third-party advertising tracking.</p>
+      <p>If future analytics can reasonably identify you, we will treat that data as personal data and update this Privacy Policy and App Store privacy information where required.</p>
+
+      <h4>3.10 Data we do not plan to collect</h4>
+      <p>Altered does not plan to collect precise location, contacts, camera data, microphone data, HealthKit data, biometric data, advertising tracking data, or social-network friend data. If this changes, we will update this Privacy Policy and ask for any permissions required by Apple or law.</p>
+      <p>Alfie, the in-app host, is scripted. Altered does not use AI chat or AI decision-making at launch.</p>
+
+      <h3>4. Sensitive data and explicit consent</h3>
+      <p>Sobriety logs, drinking logs, Chapter history, community card content and related app progress may reveal information about your wellbeing, alcohol use or personal life. In some countries, including the UK and EU, some of this may be treated as health-related or special category data.</p>
+      <p>Where required, we rely on your explicit consent to process this sensitive data for the purpose of providing Altered. You give this consent when you choose to create an account and use features that involve sobriety tracking, drinking logs, community cards or related progress features after being shown the relevant privacy information.</p>
+      <p>You can withdraw consent by deleting your account in the app or contacting us. If you withdraw consent, some or all of Altered may stop working for you because sobriety tracking and synced progress are core parts of the service.</p>
+
+      <h3>5. How we use your data</h3>
+      <ul>
+        <li>To create and manage your account.</li>
+        <li>To authenticate you through Apple Sign In or email and password login.</li>
+        <li>To provide the core app experience: sober tracking, card packs, saved cards, member status, community cards, panic tools, notifications and settings.</li>
+        <li>To sync your sobriety logs, progress and app state through Supabase where needed.</li>
+        <li>To manage your membership, free trial and access rights.</li>
+        <li>To cache content so the app can work offline once necessary content has been downloaded.</li>
+        <li>To moderate community cards and protect users from harmful or inappropriate content.</li>
+        <li>To respond to support, deletion, export, feedback and complaint requests.</li>
+        <li>To diagnose bugs, protect security and prevent fraud or misuse.</li>
+        <li>To understand product performance and improve the app if anonymous, aggregated or pseudonymous analytics are enabled.</li>
+        <li>To comply with legal, tax, accounting and regulatory obligations.</li>
+      </ul>
+
+      <h3>6. Lawful bases</h3>
+      <p>We rely on the following lawful bases under UK data protection law where they apply:</p>
+      <ul>
+        <li>Contract: to provide the app, account, membership, subscription features and support you request.</li>
+        <li>Consent and explicit consent: for push notifications, optional community submissions and sensitive alcohol-use or wellbeing data where required.</li>
+        <li>Legitimate interests: to secure the app, prevent misuse, fix bugs, understand service performance and improve the product in a privacy-conscious way.</li>
+        <li>Legal obligation: to keep records required by law and respond to lawful requests.</li>
+        <li>Vital interests: only in rare situations where processing is necessary to protect someone’s life or physical safety.</li>
+      </ul>
+
+      <h3>7. Who we share data with</h3>
+      <p>We only share personal data where necessary for the purposes described in this Privacy Policy. This may include:</p>
+      <ul>
+        <li>Apple, for App Store payments, subscriptions, app distribution, Apple Sign In, app review and platform services.</li>
+        <li>RevenueCat, for subscription entitlement management and purchase status.</li>
+        <li>Supabase, for authentication, database, remote storage, card content, community card moderation, synced progress and entitlement-related state. The Altered Supabase project is intended to use an EU region.</li>
+        <li>Mixpanel or a similar analytics provider if analytics are enabled later, limited to anonymous, aggregated or pseudonymous analytics where possible.</li>
+        <li>Hosting, infrastructure, security and email/support providers used to operate the app and support inbox.</li>
+        <li>Professional advisers, insurers, accountants and legal advisers where necessary.</li>
+        <li>Law enforcement, regulators or courts where required by law or necessary to protect rights, safety or security.</li>
+      </ul>
+      <p>We require service providers that process personal data for us to protect that data and use it only for the services they provide to us.</p>
+      <p>We do not sell your personal data. We do not use your personal data for third-party advertising tracking.</p>
+
+      <h3>8. International transfers</h3>
+      <p>Although the Altered Supabase project is intended to use an EU region, some providers may process personal data outside the United Kingdom or European Economic Area. Where this happens, we use appropriate safeguards where required, such as adequacy regulations, the UK International Data Transfer Agreement, the UK Addendum to the EU Standard Contractual Clauses, the EU Standard Contractual Clauses, or equivalent contractual and security protections.</p>
+
+      <h3>9. Notifications</h3>
+      <p>Altered may offer optional notifications for morning card openings, evening sobriety logging, the Growth Ritual and the Sunday community ritual. Notifications are opt-in and adjustable. You can turn them off in the app settings or your iOS settings. We do not require notifications for the app to function.</p>
+      <p>Notifications should not contain sensitive personal details.</p>
+
+      <h3>10. Data retention</h3>
+      <p>We keep personal data only for as long as reasonably necessary for the purposes described in this Privacy Policy. Our current intended retention approach is:</p>
+      <ul>
+        <li>Account data: while your account is active, then deleted or anonymised after account deletion unless we are legally required to keep it.</li>
+        <li>Sobriety logs, drinking logs and synced progress data: while your account is active, then deleted from active systems after account deletion unless legal retention applies.</li>
+        <li>Ritual entries: not saved by Altered and deleted immediately after the ritual experience.</li>
+        <li>Future-self identity text: not synced to Supabase and deleted immediately after the relevant app experience.</li>
+        <li>Community cards: kept while needed for moderation and the community archive. When you delete your account, cards linked to your account will be deleted or irreversibly anonymised unless the law requires retention.</li>
+        <li>Support emails: normally up to 3 years after the last contact unless needed for legal reasons.</li>
+        <li>Transaction and accounting records: normally up to 7 years where required for tax, accounting, fraud prevention or legal claims.</li>
+        <li>Analytics data, if enabled: normally kept in anonymous, aggregated or pseudonymous form for as long as useful for product improvement, and personal analytics data will be deleted or anonymised when no longer needed.</li>
+        <li>Backups: deleted or overwritten on a rolling basis, normally within 90 days where technically possible.</li>
+      </ul>
+
+      <h3>11. Account deletion and data deletion</h3>
+      <p>You can initiate deletion of your account from within the app. The intended route is Settings &gt; Account &gt; Delete Account. You can also contact us at the email address above if you need help.</p>
+      <p>Deleting your account removes your account and associated personal data from our active systems, including synced Supabase progress data, except for data we must keep for legal, tax, accounting, fraud prevention, security or safety reasons.</p>
+      <p>If you used Apple Sign In, the app should revoke the relevant Apple Sign In token as part of account deletion where required by Apple. If deletion will take time, we will tell you and confirm when it is complete.</p>
+      <p>Deleting your Altered account does not automatically cancel an active App Store subscription. You should manage or cancel subscriptions through your Apple Account subscription settings.</p>
+
+      <h3>12. Data export</h3>
+      <p>You can request a copy of personal data we hold about you by contacting us. We may need to verify your identity before responding. We aim to respond within one month unless the request is complex or the law allows more time.</p>
+
+      <h3>13. Your rights</h3>
+      <p>Depending on where you live and the data involved, you may have the right to:</p>
+      <ul>
+        <li>Access your personal data.</li>
+        <li>Correct inaccurate personal data.</li>
+        <li>Delete personal data.</li>
+        <li>Restrict or object to certain processing.</li>
+        <li>Receive a portable copy of certain data.</li>
+        <li>Withdraw consent where processing relies on consent.</li>
+        <li>Complain to a data protection regulator.</li>
+      </ul>
+      <p>In the UK, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk/">ico.org.uk</a>. We would appreciate the chance to help first, so please contact us if you have concerns.</p>
+
+      <h3>14. Security</h3>
+      <p>We use reasonable technical and organisational measures to protect personal data, including access controls, authentication, encryption in transit where appropriate, backups, service provider controls and least-privilege access where practical. No system is completely secure, so you should also protect your device, Apple Account and app login details.</p>
+
+      <h3>15. Worldwide users</h3>
+      <p>Altered may be available outside the United Kingdom. If local law gives you additional privacy rights, we will respect those rights where they apply to us. Some features, prices, rights and legal wording may vary by country or region.</p>
+
+      <h3>16. Changes to this Privacy Policy</h3>
+      <p>We may update this Privacy Policy when the app, law, service providers or data practices change. We will update the date above and, where required, notify you in the app or by another appropriate method.</p>
+
+      <h3>17. Contact</h3>
+      <p>For privacy questions, data requests, deletion requests or complaints, contact LEV ALEXANDER LIMITED at <a href="mailto:lev@lev-alexander.com">lev@lev-alexander.com</a>.</p>
+    </section>
+
+    <section id="terms-of-use" class="panel document">
+      <h2 class="document-title">Altered Terms of Use</h2>
+      <p class="legal-date">Last updated: 12 May 2026</p>
+      <p>These Terms of Use apply to your use of the Altered iOS app and related services. The app is operated by LEV ALEXANDER LIMITED, trading as Altered.</p>
+      <p>By downloading, accessing or using Altered, you agree to these Terms. If you do not agree, do not use the app.</p>
+      <p>For downloads through the Apple App Store, Apple’s standard end user licence agreement also applies unless we publish a custom licence agreement in App Store Connect. These Terms sit alongside that Apple standard licence and cover the Altered service, account, membership, content and conduct rules.</p>
+
+      <h3>1. About Altered</h3>
+      <p>Altered is a premium iOS wellness, behaviour-change and self-improvement app designed to support adults who want to stop drinking. It includes sober tracking, card packs, rituals, panic tools, notifications, community cards and scripted messages from Alfie.</p>
+      <p>Altered is not medical treatment, addiction treatment, therapy, counselling, detox support, diagnosis, crisis support or emergency support. It does not claim to cure addiction or any medical condition.</p>
+
+      <h3>2. Eligibility</h3>
+      <p>You must be at least 18 years old to use Altered. By using the app, you confirm that you are 18 or over and that you can enter into a binding agreement.</p>
+      <p>You must not use Altered where it would be unlawful for you to do so.</p>
+
+      <h3>3. Health and safety</h3>
+      <p>Altered is a self-improvement tool. It is not a substitute for medical advice, clinical treatment, counselling, emergency services or professional support.</p>
+      <p>If you think you may be physically dependent on alcohol, stopping suddenly may be dangerous. Speak to a qualified medical professional before making major changes to your drinking. If you feel at risk of harming yourself or someone else, or if there is an emergency, contact local emergency services immediately.</p>
+      <p>You are responsible for your decisions and actions. Altered can support reflection and habit change, but it cannot guarantee sobriety, prevent relapse, prevent harm, or make decisions for you.</p>
+
+      <h3>4. Account and login</h3>
+      <p>You need an account to use Altered. You can create an account using Apple Sign In or email and password login, depending on the options available in the app.</p>
+      <p>You agree to provide accurate information, keep your login details secure and tell us if you think your account has been compromised. You are responsible for activity on your account unless caused by our breach of these Terms or applicable law.</p>
+      <p>If your account uses Apple Sign In or another authentication provider, you must also comply with that provider’s terms.</p>
+
+      <h3>5. Membership, free trial and payments</h3>
+      <p>Altered is hard paywalled at launch and may offer a 3-day free trial. Access to the app requires an active paid membership unless we choose to offer another access route.</p>
+      <p>The current UK membership products are:</p>
+      <ul>
+        <li>Altered Membership Monthly: £5.99 per month.</li>
+        <li>Altered Membership Yearly: £49.99 per year.</li>
+        <li>Altered Membership Lifetime: £89.99 one-off purchase.</li>
+      </ul>
+      <p>Prices may vary by country, currency, tax treatment, Apple pricing tier, promotion or App Store territory. The final price, trial period, renewal period and payment terms shown by Apple before purchase are the terms that apply to your purchase.</p>
+      <p>Monthly and yearly memberships are auto-renewing subscriptions. They renew unless you cancel through your Apple Account subscription settings before renewal, as explained by Apple at purchase and in your Apple Account.</p>
+      <p>If you start a free trial, it will convert into a paid membership unless you cancel before the trial ends. Deleting the app or deleting your Altered account does not automatically cancel your App Store subscription.</p>
+      <p>The lifetime membership is a one-off purchase that gives access to the Altered app for as long as we operate and support the Altered app and the lifetime product, subject to these Terms and applicable law. It is not transferable, not a promise that the app will exist forever, and not a promise that every future feature will be included at no additional cost.</p>
+      <p>RevenueCat may be used to help us manage membership entitlements. Apple handles payment processing. We do not receive or store your full card details.</p>
+      <p>Refund requests for App Store purchases are handled by Apple, subject to Apple’s policies and applicable law. We cannot guarantee that Apple will grant a refund.</p>
+
+      <h3>6. Licence to use the app</h3>
+      <p>Subject to these Terms and Apple’s standard end user licence agreement, we grant you a personal, limited, non-exclusive, non-transferable, revocable licence to use Altered for your own personal, non-commercial purposes on Apple-branded products that you own or control, as permitted by Apple’s usage rules.</p>
+      <p>You must not copy, modify, reverse engineer, decompile, disassemble, attempt to derive source code from, rent, lease, lend, sell, redistribute, sublicense or make the app available over a network, except where applicable law permits this despite these restrictions.</p>
+
+      <h3>7. Your content</h3>
+      <p>Some features allow you to enter content, including community cards, support messages and feedback. Ritual entries and future-self identity text are designed to be temporary and are not saved by Altered.</p>
+      <p>You are responsible for the content you submit. You must not submit content that:</p>
+      <ul>
+        <li>Identifies another person without their permission.</li>
+        <li>Includes personal contact details in community cards.</li>
+        <li>Encourages drinking, self-harm, violence, harassment, illegal activity or unsafe behaviour.</li>
+        <li>Contains medical advice, diagnosis or treatment instructions.</li>
+        <li>Is abusive, hateful, discriminatory, sexually explicit, exploitative, threatening, defamatory or otherwise harmful.</li>
+        <li>Infringes someone else’s intellectual property, privacy or other rights.</li>
+        <li>Contains spam, malware, advertising or solicitation.</li>
+      </ul>
+      <p>For community cards, you grant us a worldwide, royalty-free licence to review, moderate, store, edit for safety or formatting, display and distribute the card anonymously within Altered and related Altered services. This licence exists only so we can operate the community card feature. You retain any rights you have in your content.</p>
+      <p>We may reject, remove, anonymise or edit community card content where we reasonably believe this is needed for safety, moderation, legal compliance or product quality.</p>
+
+      <h3>8. Ritual entries and future-self identity text</h3>
+      <p>Growth Ritual entries, Release Ritual entries and future-self identity text are designed to be temporary. They are not saved by Altered and should be deleted immediately after the relevant app experience has used them.</p>
+      <p>You are responsible for deciding what you write and for keeping your device private while using these features.</p>
+
+      <h3>9. Community cards and moderation</h3>
+      <p>Community card features are optional. Cards may be written by users or drawn from an archive. User-submitted cards require human moderation before entering the live card pool. We do not guarantee that any card will be accepted, displayed, delivered or received.</p>
+      <p>Community cards are not professional advice and should not be treated as medical, clinical, legal, financial or emergency guidance.</p>
+
+      <h3>10. Notifications</h3>
+      <p>Notifications are optional and can be managed in the app settings or iOS settings. Notifications may include reminders for card openings, sobriety logging, Growth Ritual and Sunday community ritual. You must not rely on notifications as safety-critical reminders.</p>
+
+      <h3>11. Acceptable use</h3>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Use the app for unlawful, harmful, abusive or fraudulent purposes.</li>
+        <li>Try to gain unauthorised access to the app, servers, accounts or data.</li>
+        <li>Interfere with the app’s security, moderation, payment or entitlement systems.</li>
+        <li>Use automated tools to scrape, copy, overload or manipulate the app.</li>
+        <li>Misrepresent yourself or impersonate someone else.</li>
+        <li>Use the app to provide medical, counselling, crisis or addiction treatment services to others without appropriate qualifications and permissions.</li>
+      </ul>
+
+      <h3>12. Intellectual property</h3>
+      <p>Altered, the Altered name, House of Altered, Altered Method, Alfie, app content, card content, design, animations, artwork, software, text, audio and other materials are owned by us or our licensors, except for content you submit and third-party materials used under licence.</p>
+      <p>You may use app content for your personal, non-commercial use within the app. You must not copy, publish, sell, distribute or exploit Altered content outside the app without written permission.</p>
+
+      <h3>13. Third-party services</h3>
+      <p>Altered may use third-party services such as Apple, RevenueCat, Supabase, Mixpanel if analytics are enabled, and other hosting, security, email or support providers. Your use of the app may also be subject to those providers’ terms and policies.</p>
+      <p>We are not responsible for third-party services outside our reasonable control, but we choose providers with care and explain relevant data practices in our Privacy Policy.</p>
+
+      <h3>14. Availability, changes and offline use</h3>
+      <p>We aim to provide a high-quality app, but we do not guarantee that Altered will always be available, uninterrupted, error-free or compatible with every device, operating system or future Apple software update.</p>
+      <p>The app is intended to work offline for certain cached features once necessary content has been downloaded. Some features, including sync, account, membership checks, support and community cards, may require internet access.</p>
+      <p>We may update, change, suspend or discontinue features where reasonably necessary, including for safety, legal, technical, commercial or product reasons.</p>
+
+      <h3>15. Account deletion and termination</h3>
+      <p>You can initiate account deletion inside the app. The intended route is Settings &gt; Account &gt; Delete Account. You may also contact us for help. Deleting your account removes your account and associated personal data from our active systems, subject to legal retention requirements explained in our Privacy Policy.</p>
+      <p>Deleting your Altered account does not automatically cancel any active App Store subscription. You must cancel subscriptions through your Apple Account subscription settings.</p>
+      <p>We may suspend or terminate access if you materially breach these Terms, misuse the app, create safety risks, infringe rights, or if we are required to do so by law.</p>
+
+      <h3>16. Warranty and liability</h3>
+      <p>Altered is provided with reasonable skill and care. To the fullest extent permitted by law, we do not promise that the app will achieve a particular result, prevent relapse, improve health, or meet every personal expectation.</p>
+      <p>Nothing in these Terms limits or excludes liability that cannot legally be limited or excluded, including liability for death or personal injury caused by negligence, fraud, fraudulent misrepresentation, or your statutory consumer rights.</p>
+      <p>Subject to the paragraph above, we are not liable for indirect, incidental, special, consequential or purely economic losses, loss of profit, loss of business, loss of data, loss of goodwill, or losses caused by events outside our reasonable control.</p>
+
+      <h3>17. Consumer rights</h3>
+      <p>Nothing in these Terms affects your statutory consumer rights. If you are a consumer outside the United Kingdom, you may also have mandatory rights under the laws of your country or region.</p>
+
+      <h3>18. Privacy</h3>
+      <p>Our Privacy Policy explains how we collect, use, store and share personal data. By using Altered, you should read the Privacy Policy alongside these Terms.</p>
+
+      <h3>19. Changes to these Terms</h3>
+      <p>We may update these Terms when the app, law, membership products, pricing, service providers or business model change. We will update the date above and, where required, notify you in the app or by another appropriate method. If you continue using Altered after the updated Terms take effect, you accept the updated Terms.</p>
+
+      <h3>20. Governing law</h3>
+      <p>These Terms are governed by the laws of England and Wales, except where mandatory consumer protection laws in your country or region require otherwise. The courts of England and Wales will have jurisdiction, except where applicable law gives you the right to bring proceedings elsewhere.</p>
+
+      <h3>21. Contact</h3>
+      <p>For support, legal notices or questions about these Terms, contact LEV ALEXANDER LIMITED at <a href="mailto:lev@lev-alexander.com">lev@lev-alexander.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>LEV ALEXANDER LIMITED, trading as Altered. Company number 14816976. Registered office: 80 West Street, North Creake, Fakenham, England, NR21 9LQ.</p>
+  </footer>
+</div>
+</body>
+</html>
